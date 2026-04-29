@@ -1,0 +1,5 @@
+﻿id,category,name,description,price_retail,price_wholesale,wholesale_min_qty,age_group,size,color,stock,image
+1,clothing,Джинсы детские,Синие джинсы для мальчиков,1500,1200,10,6-16,32,синий,50,jeans1.jpg
+2,clothing,Пуховик детский,Теплый пуховик для девочек,3000,2500,5,6-16,34,розовый,30,jacket1.jpg
+3,bath,Полотенце детское,Мягкое банное полотенце,800,600,20,0-16,100x150,голубой,100,towel1.jpg
+4,home,Скатерть клеенчатая,Скатерть для кухни 150x200,1200,900,15,all,150x200,зеленый,80,tablecloth1.jpg

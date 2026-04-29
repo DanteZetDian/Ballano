@@ -1,0 +1,793 @@
+/* Wholesale Page Specific Styles - ИСПРАВЛЕННЫЕ */
+
+/* Hero Section - ИСПРАВЛЕНА */
+.wholesale-hero {
+    background: linear-gradient(135deg, #0A0F2D 0%, #1A237E 50%, #8B9A46 100%);
+    padding: 120px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.wholesale-hero__content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.wholesale-hero__title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    color: white;
+}
+
+.wholesale-hero__description {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+.wholesale-hero__buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.wholesale-hero__stats {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #CD7F32;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Benefits Section */
+.benefits {
+    padding: 80px 0;
+    background: rgba(10, 15, 45, 0.05);
+}
+
+.benefits__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.benefit-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.benefit-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #8B9A46, #CD7F32);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.benefit-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #0A0F2D;
+}
+
+.benefit-list {
+    list-style: none;
+    text-align: left;
+}
+
+.benefit-list li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.benefit-list i {
+    color: #8B9A46;
+}
+
+/* Calculator Section */
+.calculator {
+    padding: 80px 0;
+}
+
+.calculator__widget {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.calculator__form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #0A0F2D;
+}
+
+.form-control {
+    padding: 12px 15px;
+    border: 1px solid rgba(10, 15, 45, 0.2);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #8B9A46;
+    box-shadow: 0 0 0 3px rgba(139, 154, 70, 0.1);
+}
+
+/* Кастомный ползунок - ИСПРАВЛЕН */
+.range-container {
+    position: relative;
+    height: 40px;
+    margin: 10px 0 5px;
+}
+
+.range-track {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: rgba(10, 15, 45, 0.1);
+    border-radius: 3px;
+    transform: translateY(-50%);
+    overflow: hidden;
+}
+
+.range-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: linear-gradient(90deg, #8B9A46, #CD7F32);
+    border-radius: 3px;
+    width: 10%;
+    transition: width 0.1s ease;
+}
+
+.range-thumb {
+    position: absolute;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    background: #8B9A46;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    border: 3px solid white;
+    transition: all 0.2s ease;
+    z-index: 2;
+    left: 10%;
+}
+
+.range-thumb:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    box-shadow: 0 4px 12px rgba(139, 154, 70, 0.4);
+}
+
+.range-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 3;
+}
+
+.range-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: rgba(10, 15, 45, 0.7);
+    margin-top: 5px;
+}
+
+.range-value {
+    font-weight: 600;
+    color: #8B9A46;
+    font-size: 1rem;
+}
+
+.calculator__result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.result-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+}
+
+.result-item {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(10, 15, 45, 0.1);
+}
+
+.result-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.result-label {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(10, 15, 45, 0.7);
+    margin-bottom: 5px;
+}
+
+.result-value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.result-value.discount {
+    color: #8B9A46;
+}
+
+.result-value.saving {
+    color: #CD7F32;
+}
+
+.result-value.total {
+    color: #0A0F2D;
+    font-size: 2rem;
+}
+
+/* Pricing Table */
+.pricing {
+    padding: 80px 0;
+    background: rgba(10, 15, 45, 0.05);
+}
+
+.pricing-table {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.pricing-column {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 40px 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-column:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.pricing-column.popular {
+    border: 2px solid #8B9A46;
+    transform: scale(1.05);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #8B9A46;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.pricing-header {
+    margin-bottom: 30px;
+}
+
+.pricing-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0A0F2D;
+}
+
+.pricing-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #CD7F32;
+}
+
+.pricing-features {
+    list-style: none;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.pricing-features li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pricing-features i.fa-check {
+    color: #8B9A46;
+}
+
+.pricing-features i.fa-times {
+    color: rgba(10, 15, 45, 0.3);
+}
+
+/* Process Steps */
+.process {
+    padding: 80px 0;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.step {
+    text-align: center;
+    padding: 30px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+}
+
+.step-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #8B9A46, #CD7F32);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.step-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #0A0F2D;
+}
+
+.step-description {
+    color: rgba(10, 15, 45, 0.7);
+    line-height: 1.5;
+}
+
+/* Case Studies */
+.case-studies {
+    padding: 80px 0;
+    background: rgba(10, 15, 45, 0.05);
+}
+
+.case-studies__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.case-study {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.case-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.case-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0A0F2D;
+}
+
+.case-stats {
+    display: flex;
+    gap: 20px;
+}
+
+.case-stat {
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #CD7F32;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: rgba(10, 15, 45, 0.7);
+}
+
+.case-description {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: rgba(10, 15, 45, 0.8);
+}
+
+.case-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background: rgba(139, 154, 70, 0.1);
+    color: #8B9A46;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* Wholesale Form */
+.wholesale-form {
+    padding: 80px 0;
+}
+
+.application-form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 40px;
+}
+
+.form-progress {
+    margin-bottom: 40px;
+}
+
+.progress-bar {
+    height: 6px;
+    background: rgba(10, 15, 45, 0.1);
+    border-radius: 3px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #8B9A46, #CD7F32);
+    width: 25%;
+    transition: width 0.3s ease;
+}
+
+.progress-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.progress-step {
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(10, 15, 45, 0.5);
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.progress-step.active {
+    background: rgba(139, 154, 70, 0.1);
+    color: #8B9A46;
+    font-weight: 600;
+}
+
+.form-steps {
+    position: relative;
+    min-height: 400px;
+}
+
+.form-step {
+    display: none;
+}
+
+.form-step.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.step-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #0A0F2D;
+    text-align: center;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.5);
+    transition: background 0.3s ease;
+}
+
+.checkbox-label:hover {
+    background: rgba(139, 154, 70, 0.1);
+}
+
+.form-hint {
+    font-size: 0.8rem;
+    color: rgba(10, 15, 45, 0.6);
+    margin-top: 5px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.btn-prev, .btn-next {
+    min-width: 120px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: white;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: rgba(10, 15, 45, 0.7);
+}
+
+.modal-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #0A0F2D;
+    text-align: center;
+}
+
+/* Кнопка outline */
+.btn-outline {
+    background: transparent;
+    border: 2px solid #8B9A46;
+    color: #8B9A46;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.btn-outline:hover {
+    background: #8B9A46;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .calculator__widget {
+        grid-template-columns: 1fr;
+    }
+    
+    .pricing-column.popular {
+        transform: none;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .case-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .wholesale-hero__title {
+        font-size: 2.2rem;
+    }
+    
+    .wholesale-hero__buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .wholesale-hero__stats {
+        justify-content: center;
+    }
+    
+    .benefits__grid,
+    .process-steps,
+    .case-studies__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .application-form {
+        padding: 20px;
+    }
+    
+    .progress-steps {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+    
+    .calculator__widget {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wholesale-hero {
+        padding: 100px 0 60px;
+    }
+    
+    .wholesale-hero__title {
+        font-size: 1.8rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .pricing-table {
+        grid-template-columns: 1fr;
+    }
+    
+    .case-studies__grid {
+        grid-template-columns: 1fr;
+    }
+}
